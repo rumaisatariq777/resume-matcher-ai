@@ -1,0 +1,60 @@
+{"created_at": "2025-06-30", "job_id": "JOB-0001", "preferred_skills": ["PowerBI"], "required_skills": ["fastapi ", "JavaScript"], "title": "Business Analyst"}
+{"created_at": "2025-03-20", "job_id": "JOB-0002", "preferred_skills": ["java ", "CSS3"], "required_skills": ["power bi ", "react "], "title": "Full Stack Developer"}
+{"created_at": "2025-05-25", "job_id": "JOB-0003", "preferred_skills": ["javascript ", "django "], "required_skills": ["java ", "Machine Learning", "excel "], "title": "Python Developer"}
+{"created_at": "2025-03-26", "job_id": "JOB-0004", "preferred_skills": ["html ", "java ", "C++"], "required_skills": ["node.js ", "PYTHON"], "title": "Data Analyst"}
+{"created_at": "2025-05-06", "job_id": "JOB-0005", "preferred_skills": ["REACT", "machine learning "], "required_skills": ["CPP", "MS Excel"], "title": "Machine Learning Engineer"}
+{"created_at": "2025-01-09", "job_id": "JOB-0006", "preferred_skills": ["CSS3", "PowerBI", "C++"], "required_skills": ["Fast API", "ML", "excel ", "Node.js"], "title": "AI Engineer"}
+{"created_at": "2025-02-25", "job_id": "JOB-0007", "preferred_skills": ["Power BI", "MySQL", "Node.js"], "required_skills": ["PYTHON", "Django"], "title": "Python Developer"}
+{"created_at": "2025-04-16", "job_id": "JOB-0008", "preferred_skills": ["FastAPI", "DJANGO"], "required_skills": ["css ", "PYTHON", "c++ ", "Git"], "title": "AI Engineer"}
+{"created_at": "2025-06-28", "job_id": "JOB-0009", "preferred_skills": ["HTML"], "required_skills": ["JAVA", "fastapi "], "title": "AI Engineer"}
+{"created_at": "2025-04-12", "job_id": "JOB-0010", "preferred_skills": ["java ", "excel "], "required_skills": ["Django", "Node.js", "JS", "PowerBI"], "title": "Machine Learning Engineer"}
+{"created_at": "2025-06-17", "job_id": "JOB-0011", "preferred_skills": ["c++ ", "REACT"], "required_skills": ["MySQL", "Machine Learning"], "title": "Frontend Developer"}
+{"created_at": "2025-01-22", "job_id": "JOB-0012", "preferred_skills": ["JAVA"], "required_skills": ["javascript ", "SQL", "MS Excel", "Django"], "title": "Backend Developer"}
+{"created_at": "2025-05-02", "job_id": "JOB-0013", "preferred_skills": ["C++", "JS"], "required_skills": ["GIT", "Django", "CSS"], "title": "Business Analyst"}
+{"created_at": "2025-03-22", "job_id": "JOB-0014", "preferred_skills": ["HTML"], "required_skills": ["PowerBI", "JS", "GIT"], "title": "Backend Developer"}
+{"created_at": "2025-02-11", "job_id": "JOB-0015", "preferred_skills": ["Django"], "required_skills": ["CPP", "NodeJS"], "title": "Machine Learning Engineer"}
+{"created_at": "2025-05-09", "job_id": "JOB-0016", "preferred_skills": ["JAVA"], "required_skills": ["c++ ", "excel ", "MySQL", "Git"], "title": "Frontend Developer"}
+{"created_at": "2025-04-26", "job_id": "JOB-0017", "preferred_skills": ["excel ", "CSS"], "required_skills": ["PYTHON", "JS", "MySQL", "react "], "title": "Machine Learning Engineer"}
+{"created_at": "2025-01-22", "job_id": "JOB-0018", "preferred_skills": ["DJANGO"], "required_skills": ["CSS", "JAVA", "MySQL"], "title": "Software Engineer"}
+{"created_at": "2025-03-23", "job_id": "JOB-0019", "preferred_skills": ["Power BI", "HTML5"], "required_skills": ["Django", "react ", "Fast API", "JS"], "title": "Software Engineer"}
+{"created_at": "2025-02-17", "job_id": "JOB-0020", "preferred_skills": ["Machine Learning"], "required_skills": ["javascript ", "python ", "HTML"], "title": "Frontend Developer"}
+{"created_at": "2025-06-03", "job_id": "JOB-0021", "preferred_skills": ["MySQL", "JavaScript"], "required_skills": ["Java", "Power BI", "excel "], "title": "Business Analyst"}
+{"created_at": "2025-06-25", "job_id": "JOB-0022", "preferred_skills": ["DJANGO", "JS"], "required_skills": ["PYTHON", "HTML5", "SQL"], "title": "Backend Developer"}
+{"created_at": "2025-03-12", "job_id": "JOB-0023", "preferred_skills": ["Django"], "required_skills": ["NodeJS", "HTML", "Excel"], "title": "Software Engineer"}
+{"created_at": "2025-02-20", "job_id": "JOB-0024", "preferred_skills": ["css ", "HTML5"], "required_skills": ["Machine Learning", "DJANGO", "JS"], "title": "Business Analyst"}
+{"created_at": "2025-03-27", "job_id": "JOB-0025", "preferred_skills": ["sql "], "required_skills": ["NodeJS", "HTML5", "python "], "title": "Web Developer"}
+{"created_at": "2025-05-28", "job_id": "JOB-0026", "preferred_skills": ["css ", "power bi ", "react "], "required_skills": ["c++ ", "NodeJS", "HTML"], "title": "Web Developer"}
+{"created_at": "2025-05-20", "job_id": "JOB-0027", "preferred_skills": ["DJANGO", "Power BI"], "required_skills": ["sql ", "HTML"], "title": "Business Analyst"}
+{"created_at": "2025-04-15", "job_id": "JOB-0028", "preferred_skills": ["python ", "fastapi ", "ML"], "required_skills": ["DJANGO", "Java"], "title": "Frontend Developer"}
+{"created_at": "2025-05-30", "job_id": "JOB-0029", "preferred_skills": ["django ", "PowerBI"], "required_skills": ["node.js ", "git ", "html ", "React"], "title": "Web Developer"}
+{"created_at": "2025-03-05", "job_id": "JOB-0030", "preferred_skills": ["MySQL", "PowerBI", "Python"], "required_skills": ["java ", "MS Excel", "Fast API"], "title": "Frontend Developer"}
+{"created_at": "2025-05-13", "job_id": "JOB-0031", "preferred_skills": ["Python", "fastapi ", "SQL"], "required_skills": ["css ", "NodeJS", "Git", "C++"], "title": "AI Engineer"}
+{"created_at": "2025-01-27", "job_id": "JOB-0032", "preferred_skills": ["CSS", "sql ", "Power BI"], "required_skills": ["Fast API", "CPP", "REACT", "ML"], "title": "Web Developer"}
+{"created_at": "2025-05-04", "job_id": "JOB-0033", "preferred_skills": ["fastapi ", "Node.js"], "required_skills": ["power bi ", "javascript ", "excel "], "title": "AI Engineer"}
+{"created_at": "2025-01-06", "job_id": "JOB-0034", "preferred_skills": ["Django", "MS Excel"], "required_skills": ["javascript ", "Machine Learning", "fastapi "], "title": "Frontend Developer"}
+{"created_at": "2025-03-01", "job_id": "JOB-0035", "preferred_skills": ["NodeJS", "REACT", "java "], "required_skills": ["JavaScript", "GIT", "Django"], "title": "Web Developer"}
+{"created_at": "2025-04-10", "job_id": "JOB-0036", "preferred_skills": ["Django", "sql ", "Fast API"], "required_skills": ["Node.js", "PowerBI", "GIT"], "title": "Software Engineer"}
+{"created_at": "2025-02-20", "job_id": "JOB-0037", "preferred_skills": ["HTML5", "FastAPI", "javascript "], "required_skills": ["REACT", "Power BI"], "title": "Full Stack Developer"}
+{"created_at": "2025-04-11", "job_id": "JOB-0038", "preferred_skills": ["java "], "required_skills": ["HTML5", "git ", "ML"], "title": "Business Analyst"}
+{"created_at": "2025-06-22", "job_id": "JOB-0039", "preferred_skills": ["node.js "], "required_skills": ["CSS3", "PowerBI", "machine learning ", "CPP"], "title": "Frontend Developer"}
+{"created_at": "2025-04-10", "job_id": "JOB-0040", "preferred_skills": ["HTML5", "Power BI"], "required_skills": ["JavaScript", "react "], "title": "AI Engineer"}
+{"created_at": "2025-05-06", "job_id": "JOB-0041", "preferred_skills": ["DJANGO", "Power BI", "ML"], "required_skills": ["node.js ", "CPP", "MySQL"], "title": "Backend Developer"}
+{"created_at": "2025-02-19", "job_id": "JOB-0042", "preferred_skills": ["c++ "], "required_skills": ["Node.js", "css ", "Machine Learning"], "title": "Backend Developer"}
+{"created_at": "2025-01-08", "job_id": "JOB-0043", "preferred_skills": ["sql ", "Excel", "Django"], "required_skills": ["java ", "GIT", "machine learning "], "title": "Business Analyst"}
+{"created_at": "2025-05-21", "job_id": "JOB-0044", "preferred_skills": ["react ", "JAVA"], "required_skills": ["python ", "HTML"], "title": "Web Developer"}
+{"created_at": "2025-04-19", "job_id": "JOB-0045", "preferred_skills": ["CSS3"], "required_skills": ["CPP", "JavaScript", "HTML5", "java "], "title": "Data Analyst"}
+{"created_at": "2025-01-31", "job_id": "JOB-0046", "preferred_skills": ["django ", "react ", "HTML"], "required_skills": ["Excel", "git "], "title": "Web Developer"}
+{"created_at": "2025-06-11", "job_id": "JOB-0047", "preferred_skills": ["CPP"], "required_skills": ["DJANGO", "fastapi "], "title": "Business Analyst"}
+{"created_at": "2025-03-13", "job_id": "JOB-0048", "preferred_skills": ["react "], "required_skills": ["C++", "Node.js", "DJANGO"], "title": "AI Engineer"}
+{"created_at": "2025-06-29", "job_id": "JOB-0049", "preferred_skills": ["django ", "C++", "git "], "required_skills": ["node.js ", "CSS3", "FastAPI", "HTML"], "title": "Backend Developer"}
+{"created_at": "2025-02-06", "job_id": "JOB-0050", "preferred_skills": ["css "], "required_skills": ["Node.js", "Fast API"], "title": "Web Developer"}
+{"created_at": "2025-03-25", "job_id": "JOB-0051", "preferred_skills": ["ML", "javascript ", "c++ "], "required_skills": ["html ", "GIT", "MySQL", "django "], "title": "Web Developer"}
+{"created_at": "2025-04-12", "job_id": "JOB-0052", "preferred_skills": ["Machine Learning"], "required_skills": ["MS Excel", "DJANGO", "Fast API", "javascript "], "title": "AI Engineer"}
+{"created_at": "2025-02-03", "job_id": "JOB-0053", "preferred_skills": ["machine learning ", "HTML5"], "required_skills": ["excel ", "react "], "title": "Business Analyst"}
+{"created_at": "2025-01-01", "job_id": "JOB-0054", "preferred_skills": ["FastAPI", "javascript "], "required_skills": ["DJANGO", "css ", "Git", "Python"], "title": "Web Developer"}
+{"created_at": "2025-03-06", "job_id": "JOB-0055", "preferred_skills": ["HTML5"], "required_skills": ["FastAPI", "NodeJS", "Git"], "title": "Full Stack Developer"}
+{"created_at": "2025-04-20", "job_id": "JOB-0056", "preferred_skills": ["NodeJS", "PYTHON"], "required_skills": ["git ", "PowerBI"], "title": "Data Analyst"}
+{"created_at": "2025-01-03", "job_id": "JOB-0057", "preferred_skills": ["ML"], "required_skills": ["FastAPI", "JavaScript", "PYTHON", "React"], "title": "Web Developer"}
+{"created_at": "2025-01-27", "job_id": "JOB-0058", "preferred_skills": ["JavaScript", "sql ", "Node.js"], "required_skills": ["css ", "Excel"], "title": "Frontend Developer"}
+{"created_at": "2025-01-03", "job_id": "JOB-0059", "preferred_skills": ["SQL", "DJANGO"], "required_skills": ["PowerBI", "HTML5", "Node.js"], "title": "Business Analyst"}
+{"created_at": "2025-05-31", "job_id": "JOB-0060", "preferred_skills": ["React", "Power BI", "SQL"], "required_skills": ["node.js ", "ML", "css ", "FastAPI"], "title": "Frontend Developer"}
